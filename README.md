@@ -1,17 +1,40 @@
-# map_test
+# Flutter Google Maps App
 
-A new Flutter project.
+A simple Flutter project demonstrating how to use Google Maps with live location access, markers, camera animation, PolyLine ,and Provider state management.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Get user's current location using Geolocator
+- Display Google Map
+- Add current location marker
+- Add markers dynamically by tapping on the map
+- Animate camera to selected location
+- Using PolyLine
+- State management using Provider
+- Google Maps API integration
+- Secure API Key setup using `local.properties`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Packages Used
+
+```yaml
+geolocator: ^14.0.2
+google_maps_flutter: ^2.17.0
+provider: ^6.1.5+1
+```
+
+---
+
+## Project Structure
+
+```text
+lib/
+│
+├── main.dart
+├── map_view.dart
+└── location_service.dart
+```
+
