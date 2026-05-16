@@ -14,7 +14,7 @@ A simple Flutter project demonstrating how to use Google Maps with live location
 - Using PolyLine
 - State management using Provider
 - Google Maps API integration
-- Secure API Key setup using `local.properties`
+- Secure API Key setup using `local.properties `
 
 ---
 
